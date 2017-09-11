@@ -15,6 +15,11 @@ Install samba on Ubuntu, succeeded!.
       writable =yes
 5. restart samba:    sudo /etc/init.d/smbd restart
 6. in windows type : //192. . . /share
+7. if need password access, #public = yes
+   7.1 touch /etc/samba/smbpasswd
+   7.2 smbpasswd -a odoodev   #add a user 'odoodev'
+   7.3 type in the password for this user
+   7.4 restart samba
 
 
 
